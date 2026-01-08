@@ -1,0 +1,18 @@
+# Object files
+*.o
+
+# Executable files
+*.out
+*.exe
+
+# Debug logs
+*.log
+
+# macOS
+.DS_Store
+
+# Local environment
+.env
+
+# CMake / build folders (opsiyonel)
+build/
